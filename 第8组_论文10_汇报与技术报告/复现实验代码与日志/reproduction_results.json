@@ -1,0 +1,1721 @@
+{
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "torch_version": "2.10.0+cu130",
+  "wn18rr_stats": {
+    "entities": 40943,
+    "relations": 11,
+    "train": 86835,
+    "valid": 3034,
+    "test": 3134
+  },
+  "icews14_stats": {
+    "entities": 7128,
+    "relations": 230,
+    "timestamps": 365,
+    "train": 63685,
+    "valid": 13823,
+    "test": 13222
+  },
+  "static_wn18rr": [
+    {
+      "model": "TransE",
+      "train_seconds": 47.8,
+      "loss_curve": [
+        {
+          "epoch": 1,
+          "loss": 2.20491
+        },
+        {
+          "epoch": 2,
+          "loss": 0.97428
+        },
+        {
+          "epoch": 3,
+          "loss": 0.65446
+        },
+        {
+          "epoch": 4,
+          "loss": 0.50604
+        },
+        {
+          "epoch": 5,
+          "loss": 0.4154
+        },
+        {
+          "epoch": 6,
+          "loss": 0.35574
+        },
+        {
+          "epoch": 7,
+          "loss": 0.31632
+        },
+        {
+          "epoch": 8,
+          "loss": 0.29115
+        },
+        {
+          "epoch": 9,
+          "loss": 0.27299
+        },
+        {
+          "epoch": 10,
+          "loss": 0.26026
+        },
+        {
+          "epoch": 11,
+          "loss": 0.25219
+        },
+        {
+          "epoch": 12,
+          "loss": 0.24803
+        },
+        {
+          "epoch": 13,
+          "loss": 0.24365
+        },
+        {
+          "epoch": 14,
+          "loss": 0.23916
+        },
+        {
+          "epoch": 15,
+          "loss": 0.23817
+        },
+        {
+          "epoch": 16,
+          "loss": 0.23659
+        },
+        {
+          "epoch": 17,
+          "loss": 0.23709
+        },
+        {
+          "epoch": 18,
+          "loss": 0.23779
+        },
+        {
+          "epoch": 19,
+          "loss": 0.23767
+        },
+        {
+          "epoch": 20,
+          "loss": 0.2378
+        },
+        {
+          "epoch": 21,
+          "loss": 0.24074
+        },
+        {
+          "epoch": 22,
+          "loss": 0.24213
+        },
+        {
+          "epoch": 23,
+          "loss": 0.24282
+        },
+        {
+          "epoch": 24,
+          "loss": 0.242
+        },
+        {
+          "epoch": 25,
+          "loss": 0.2447
+        },
+        {
+          "epoch": 26,
+          "loss": 0.24667
+        },
+        {
+          "epoch": 27,
+          "loss": 0.24984
+        },
+        {
+          "epoch": 28,
+          "loss": 0.25062
+        },
+        {
+          "epoch": 29,
+          "loss": 0.25146
+        },
+        {
+          "epoch": 30,
+          "loss": 0.25194
+        },
+        {
+          "epoch": 31,
+          "loss": 0.25558
+        },
+        {
+          "epoch": 32,
+          "loss": 0.25616
+        },
+        {
+          "epoch": 33,
+          "loss": 0.25602
+        },
+        {
+          "epoch": 34,
+          "loss": 0.25944
+        },
+        {
+          "epoch": 35,
+          "loss": 0.26071
+        },
+        {
+          "epoch": 36,
+          "loss": 0.25946
+        },
+        {
+          "epoch": 37,
+          "loss": 0.26314
+        },
+        {
+          "epoch": 38,
+          "loss": 0.264
+        },
+        {
+          "epoch": 39,
+          "loss": 0.26333
+        },
+        {
+          "epoch": 40,
+          "loss": 0.26414
+        },
+        {
+          "epoch": 41,
+          "loss": 0.26673
+        },
+        {
+          "epoch": 42,
+          "loss": 0.26905
+        },
+        {
+          "epoch": 43,
+          "loss": 0.27189
+        },
+        {
+          "epoch": 44,
+          "loss": 0.27079
+        },
+        {
+          "epoch": 45,
+          "loss": 0.27095
+        },
+        {
+          "epoch": 46,
+          "loss": 0.2729
+        },
+        {
+          "epoch": 47,
+          "loss": 0.27299
+        },
+        {
+          "epoch": 48,
+          "loss": 0.27466
+        },
+        {
+          "epoch": 49,
+          "loss": 0.27284
+        },
+        {
+          "epoch": 50,
+          "loss": 0.27509
+        }
+      ],
+      "overall": {
+        "MR": 3447.3686183790683,
+        "MRR": 0.2013054732162071,
+        "Hits@1": 0.018187619655392468,
+        "Hits@3": 0.3426930440331844,
+        "Hits@10": 0.49170389278876836,
+        "Count": 3134
+      },
+      "by_relation": {
+        "_member_of_domain_usage": {
+          "MR": 4573.541666666667,
+          "MRR": 0.14520964985703197,
+          "Hits@1": 0.041666666666666664,
+          "Hits@3": 0.16666666666666666,
+          "Hits@10": 0.3125,
+          "Count": 24
+        },
+        "_verb_group": {
+          "MR": 73.24358974358974,
+          "MRR": 0.3552506421441097,
+          "Hits@1": 0.0,
+          "Hits@3": 0.6794871794871795,
+          "Hits@10": 0.9615384615384616,
+          "Count": 39
+        },
+        "_member_of_domain_region": {
+          "MR": 5075.942307692308,
+          "MRR": 0.08545593244744071,
+          "Hits@1": 0.038461538461538464,
+          "Hits@3": 0.07692307692307693,
+          "Hits@10": 0.21153846153846154,
+          "Count": 26
+        },
+        "_member_meronym": {
+          "MR": 1354.244071146245,
+          "MRR": 0.17557312078640058,
+          "Hits@1": 0.06719367588932806,
+          "Hits@3": 0.21541501976284586,
+          "Hits@10": 0.3695652173913043,
+          "Count": 253
+        },
+        "_hypernym": {
+          "MR": 7159.77857713829,
+          "MRR": 0.04908446727517557,
+          "Hits@1": 0.002797761790567546,
+          "Hits@3": 0.042366107114308556,
+          "Hits@10": 0.15547561950439648,
+          "Count": 1251
+        },
+        "_has_part": {
+          "MR": 1896.0901162790697,
+          "MRR": 0.10501839356427754,
+          "Hits@1": 0.014534883720930232,
+          "Hits@3": 0.13372093023255813,
+          "Hits@10": 0.2877906976744186,
+          "Count": 172
+        },
+        "_derivationally_related_form": {
+          "MR": 143.14851024208565,
+          "MRR": 0.38997624305925294,
+          "Hits@1": 0.0,
+          "Hits@3": 0.7662942271880819,
+          "Hits@10": 0.9394785847299814,
+          "Count": 1074
+        },
+        "_also_see": {
+          "MR": 1409.2410714285713,
+          "MRR": 0.24599202337329068,
+          "Hits@1": 0.0,
+          "Hits@3": 0.42857142857142855,
+          "Hits@10": 0.7053571428571429,
+          "Count": 56
+        },
+        "_instance_hypernym": {
+          "MR": 2496.6127049180327,
+          "MRR": 0.2677807300205181,
+          "Hits@1": 0.1680327868852459,
+          "Hits@3": 0.319672131147541,
+          "Hits@10": 0.47950819672131145,
+          "Count": 122
+        },
+        "_synset_domain_topic_of": {
+          "MR": 3478.6381578947367,
+          "MRR": 0.1869523942584707,
+          "Hits@1": 0.10087719298245613,
+          "Hits@3": 0.20614035087719298,
+          "Hits@10": 0.37719298245614036,
+          "Count": 114
+        },
+        "_similar_to": {
+          "MR": 4.166666666666667,
+          "MRR": 0.2833333333333333,
+          "Hits@1": 0.0,
+          "Hits@3": 0.5,
+          "Hits@10": 1.0,
+          "Count": 3
+        }
+      }
+    },
+    {
+      "model": "DistMult",
+      "train_seconds": 36.07,
+      "loss_curve": [
+        {
+          "epoch": 1,
+          "loss": 1.38605
+        },
+        {
+          "epoch": 2,
+          "loss": 1.3749
+        },
+        {
+          "epoch": 3,
+          "loss": 1.28318
+        },
+        {
+          "epoch": 4,
+          "loss": 1.06257
+        },
+        {
+          "epoch": 5,
+          "loss": 0.88963
+        },
+        {
+          "epoch": 6,
+          "loss": 0.82285
+        },
+        {
+          "epoch": 7,
+          "loss": 0.79736
+        },
+        {
+          "epoch": 8,
+          "loss": 0.76579
+        },
+        {
+          "epoch": 9,
+          "loss": 0.65237
+        },
+        {
+          "epoch": 10,
+          "loss": 0.43734
+        },
+        {
+          "epoch": 11,
+          "loss": 0.27959
+        },
+        {
+          "epoch": 12,
+          "loss": 0.20136
+        },
+        {
+          "epoch": 13,
+          "loss": 0.16391
+        },
+        {
+          "epoch": 14,
+          "loss": 0.14351
+        },
+        {
+          "epoch": 15,
+          "loss": 0.13437
+        },
+        {
+          "epoch": 16,
+          "loss": 0.12519
+        },
+        {
+          "epoch": 17,
+          "loss": 0.11981
+        },
+        {
+          "epoch": 18,
+          "loss": 0.11356
+        },
+        {
+          "epoch": 19,
+          "loss": 0.11252
+        },
+        {
+          "epoch": 20,
+          "loss": 0.10847
+        },
+        {
+          "epoch": 21,
+          "loss": 0.10607
+        },
+        {
+          "epoch": 22,
+          "loss": 0.10851
+        },
+        {
+          "epoch": 23,
+          "loss": 0.10538
+        },
+        {
+          "epoch": 24,
+          "loss": 0.10144
+        },
+        {
+          "epoch": 25,
+          "loss": 0.10373
+        },
+        {
+          "epoch": 26,
+          "loss": 0.10219
+        },
+        {
+          "epoch": 27,
+          "loss": 0.10251
+        },
+        {
+          "epoch": 28,
+          "loss": 0.10238
+        },
+        {
+          "epoch": 29,
+          "loss": 0.10133
+        },
+        {
+          "epoch": 30,
+          "loss": 0.09934
+        },
+        {
+          "epoch": 31,
+          "loss": 0.09774
+        },
+        {
+          "epoch": 32,
+          "loss": 0.09957
+        },
+        {
+          "epoch": 33,
+          "loss": 0.09723
+        },
+        {
+          "epoch": 34,
+          "loss": 0.09672
+        },
+        {
+          "epoch": 35,
+          "loss": 0.09744
+        },
+        {
+          "epoch": 36,
+          "loss": 0.09723
+        },
+        {
+          "epoch": 37,
+          "loss": 0.09729
+        },
+        {
+          "epoch": 38,
+          "loss": 0.09642
+        },
+        {
+          "epoch": 39,
+          "loss": 0.09637
+        },
+        {
+          "epoch": 40,
+          "loss": 0.09827
+        },
+        {
+          "epoch": 41,
+          "loss": 0.09524
+        },
+        {
+          "epoch": 42,
+          "loss": 0.09426
+        },
+        {
+          "epoch": 43,
+          "loss": 0.09454
+        },
+        {
+          "epoch": 44,
+          "loss": 0.09638
+        },
+        {
+          "epoch": 45,
+          "loss": 0.09378
+        },
+        {
+          "epoch": 46,
+          "loss": 0.09656
+        },
+        {
+          "epoch": 47,
+          "loss": 0.09571
+        },
+        {
+          "epoch": 48,
+          "loss": 0.09323
+        },
+        {
+          "epoch": 49,
+          "loss": 0.09527
+        },
+        {
+          "epoch": 50,
+          "loss": 0.09455
+        }
+      ],
+      "overall": {
+        "MR": 8069.07123484365,
+        "MRR": 0.4046612088142639,
+        "Hits@1": 0.381620931716656,
+        "Hits@3": 0.41384811742182515,
+        "Hits@10": 0.44926611359285257,
+        "Count": 3134
+      },
+      "by_relation": {
+        "_member_of_domain_usage": {
+          "MR": 16989.510416666668,
+          "MRR": 0.03724833877613637,
+          "Hits@1": 0.020833333333333332,
+          "Hits@3": 0.041666666666666664,
+          "Hits@10": 0.10416666666666667,
+          "Count": 24
+        },
+        "_verb_group": {
+          "MR": 856.1153846153846,
+          "MRR": 0.9615392530048928,
+          "Hits@1": 0.9487179487179487,
+          "Hits@3": 0.9743589743589743,
+          "Hits@10": 0.9743589743589743,
+          "Count": 39
+        },
+        "_member_of_domain_region": {
+          "MR": 12270.038461538461,
+          "MRR": 0.04294093277083713,
+          "Hits@1": 0.019230769230769232,
+          "Hits@3": 0.057692307692307696,
+          "Hits@10": 0.07692307692307693,
+          "Count": 26
+        },
+        "_member_meronym": {
+          "MR": 5641.935770750988,
+          "MRR": 0.07184699607805325,
+          "Hits@1": 0.037549407114624504,
+          "Hits@3": 0.07114624505928854,
+          "Hits@10": 0.1482213438735178,
+          "Count": 253
+        },
+        "_hypernym": {
+          "MR": 13881.256994404477,
+          "MRR": 0.07573870861896818,
+          "Hits@1": 0.04636290967226219,
+          "Hits@3": 0.08713029576338929,
+          "Hits@10": 0.13149480415667467,
+          "Count": 1251
+        },
+        "_has_part": {
+          "MR": 11636.311046511628,
+          "MRR": 0.09332586260559951,
+          "Hits@1": 0.04941860465116279,
+          "Hits@3": 0.10465116279069768,
+          "Hits@10": 0.18023255813953487,
+          "Count": 172
+        },
+        "_derivationally_related_form": {
+          "MR": 672.56447858473,
+          "MRR": 0.9528864309893363,
+          "Hits@1": 0.9483240223463687,
+          "Hits@3": 0.9567039106145251,
+          "Hits@10": 0.9608938547486033,
+          "Count": 1074
+        },
+        "_also_see": {
+          "MR": 9063.575892857143,
+          "MRR": 0.5938668456501353,
+          "Hits@1": 0.5803571428571429,
+          "Hits@3": 0.6071428571428571,
+          "Hits@10": 0.6071428571428571,
+          "Count": 56
+        },
+        "_instance_hypernym": {
+          "MR": 9041.159836065573,
+          "MRR": 0.21781075311334097,
+          "Hits@1": 0.1598360655737705,
+          "Hits@3": 0.24180327868852458,
+          "Hits@10": 0.3360655737704918,
+          "Count": 122
+        },
+        "_synset_domain_topic_of": {
+          "MR": 12290.217105263158,
+          "MRR": 0.11833182628965636,
+          "Hits@1": 0.07456140350877193,
+          "Hits@3": 0.15350877192982457,
+          "Hits@10": 0.19736842105263158,
+          "Count": 114
+        },
+        "_similar_to": {
+          "MR": 1.0,
+          "MRR": 1.0,
+          "Hits@1": 1.0,
+          "Hits@3": 1.0,
+          "Hits@10": 1.0,
+          "Count": 3
+        }
+      }
+    },
+    {
+      "model": "RotatE",
+      "train_seconds": 126.37,
+      "loss_curve": [
+        {
+          "epoch": 1,
+          "loss": 3.91426
+        },
+        {
+          "epoch": 2,
+          "loss": 1.15429
+        },
+        {
+          "epoch": 3,
+          "loss": 0.63442
+        },
+        {
+          "epoch": 4,
+          "loss": 0.47184
+        },
+        {
+          "epoch": 5,
+          "loss": 0.38252
+        },
+        {
+          "epoch": 6,
+          "loss": 0.32984
+        },
+        {
+          "epoch": 7,
+          "loss": 0.29859
+        },
+        {
+          "epoch": 8,
+          "loss": 0.27854
+        },
+        {
+          "epoch": 9,
+          "loss": 0.2649
+        },
+        {
+          "epoch": 10,
+          "loss": 0.25792
+        },
+        {
+          "epoch": 11,
+          "loss": 0.25283
+        },
+        {
+          "epoch": 12,
+          "loss": 0.24743
+        },
+        {
+          "epoch": 13,
+          "loss": 0.24491
+        },
+        {
+          "epoch": 14,
+          "loss": 0.2462
+        },
+        {
+          "epoch": 15,
+          "loss": 0.24577
+        },
+        {
+          "epoch": 16,
+          "loss": 0.24715
+        },
+        {
+          "epoch": 17,
+          "loss": 0.2481
+        },
+        {
+          "epoch": 18,
+          "loss": 0.24903
+        },
+        {
+          "epoch": 19,
+          "loss": 0.25198
+        },
+        {
+          "epoch": 20,
+          "loss": 0.25471
+        },
+        {
+          "epoch": 21,
+          "loss": 0.25772
+        },
+        {
+          "epoch": 22,
+          "loss": 0.26297
+        },
+        {
+          "epoch": 23,
+          "loss": 0.26814
+        },
+        {
+          "epoch": 24,
+          "loss": 0.27171
+        },
+        {
+          "epoch": 25,
+          "loss": 0.27638
+        },
+        {
+          "epoch": 26,
+          "loss": 0.27941
+        },
+        {
+          "epoch": 27,
+          "loss": 0.28366
+        },
+        {
+          "epoch": 28,
+          "loss": 0.28806
+        },
+        {
+          "epoch": 29,
+          "loss": 0.29331
+        },
+        {
+          "epoch": 30,
+          "loss": 0.29835
+        },
+        {
+          "epoch": 31,
+          "loss": 0.30161
+        },
+        {
+          "epoch": 32,
+          "loss": 0.30683
+        },
+        {
+          "epoch": 33,
+          "loss": 0.31123
+        },
+        {
+          "epoch": 34,
+          "loss": 0.31569
+        },
+        {
+          "epoch": 35,
+          "loss": 0.32191
+        },
+        {
+          "epoch": 36,
+          "loss": 0.32473
+        },
+        {
+          "epoch": 37,
+          "loss": 0.33058
+        },
+        {
+          "epoch": 38,
+          "loss": 0.33208
+        },
+        {
+          "epoch": 39,
+          "loss": 0.33253
+        },
+        {
+          "epoch": 40,
+          "loss": 0.33351
+        },
+        {
+          "epoch": 41,
+          "loss": 0.33075
+        },
+        {
+          "epoch": 42,
+          "loss": 0.32383
+        },
+        {
+          "epoch": 43,
+          "loss": 0.32635
+        },
+        {
+          "epoch": 44,
+          "loss": 0.3291
+        },
+        {
+          "epoch": 45,
+          "loss": 0.33029
+        },
+        {
+          "epoch": 46,
+          "loss": 0.32402
+        },
+        {
+          "epoch": 47,
+          "loss": 0.32702
+        },
+        {
+          "epoch": 48,
+          "loss": 0.32603
+        },
+        {
+          "epoch": 49,
+          "loss": 0.32227
+        },
+        {
+          "epoch": 50,
+          "loss": 0.32326
+        }
+      ],
+      "overall": {
+        "MR": 3476.694719208679,
+        "MRR": 0.4425907289795991,
+        "Hits@1": 0.38943841735800894,
+        "Hits@3": 0.46490108487555837,
+        "Hits@10": 0.5449904275686024,
+        "Count": 3134
+      },
+      "by_relation": {
+        "_member_of_domain_usage": {
+          "MR": 5516.729166666667,
+          "MRR": 0.31759616211071967,
+          "Hits@1": 0.2916666666666667,
+          "Hits@3": 0.3125,
+          "Hits@10": 0.375,
+          "Count": 24
+        },
+        "_verb_group": {
+          "MR": 41.98717948717949,
+          "MRR": 0.8439751510148557,
+          "Hits@1": 0.7564102564102564,
+          "Hits@3": 0.9230769230769231,
+          "Hits@10": 0.9487179487179487,
+          "Count": 39
+        },
+        "_member_of_domain_region": {
+          "MR": 7225.75,
+          "MRR": 0.179430102662639,
+          "Hits@1": 0.1346153846153846,
+          "Hits@3": 0.21153846153846154,
+          "Hits@10": 0.25,
+          "Count": 26
+        },
+        "_member_meronym": {
+          "MR": 1162.4624505928855,
+          "MRR": 0.18483955227502585,
+          "Hits@1": 0.11264822134387352,
+          "Hits@3": 0.18379446640316205,
+          "Hits@10": 0.3557312252964427,
+          "Count": 253
+        },
+        "_hypernym": {
+          "MR": 7130.142885691447,
+          "MRR": 0.14100252720296788,
+          "Hits@1": 0.0815347721822542,
+          "Hits@3": 0.15947242206235013,
+          "Hits@10": 0.2637889688249401,
+          "Count": 1251
+        },
+        "_has_part": {
+          "MR": 1944.3473837209303,
+          "MRR": 0.1674316176581417,
+          "Hits@1": 0.07848837209302326,
+          "Hits@3": 0.20348837209302326,
+          "Hits@10": 0.32848837209302323,
+          "Count": 172
+        },
+        "_derivationally_related_form": {
+          "MR": 190.83030726256985,
+          "MRR": 0.9085728777567909,
+          "Hits@1": 0.8822160148975792,
+          "Hits@3": 0.930633147113594,
+          "Hits@10": 0.9501862197392924,
+          "Count": 1074
+        },
+        "_also_see": {
+          "MR": 885.7678571428571,
+          "MRR": 0.5900703710110679,
+          "Hits@1": 0.5178571428571429,
+          "Hits@3": 0.6428571428571429,
+          "Hits@10": 0.7321428571428571,
+          "Count": 56
+        },
+        "_instance_hypernym": {
+          "MR": 2854.7336065573772,
+          "MRR": 0.30480423250259864,
+          "Hits@1": 0.19262295081967212,
+          "Hits@3": 0.36475409836065575,
+          "Hits@10": 0.4959016393442623,
+          "Count": 122
+        },
+        "_synset_domain_topic_of": {
+          "MR": 3709.4561403508774,
+          "MRR": 0.35862007742257385,
+          "Hits@1": 0.29385964912280704,
+          "Hits@3": 0.38596491228070173,
+          "Hits@10": 0.47368421052631576,
+          "Count": 114
+        },
+        "_similar_to": {
+          "MR": 1.0,
+          "MRR": 1.0,
+          "Hits@1": 1.0,
+          "Hits@3": 1.0,
+          "Hits@10": 1.0,
+          "Count": 3
+        }
+      }
+    }
+  ],
+  "temporal_icews14": [
+    {
+      "model": "TTransE",
+      "scenario": "Interpolation",
+      "MRR": 0.3572685478041622,
+      "Hits@1": 0.2027681137498109,
+      "Hits@3": 0.4467175918923007,
+      "Hits@10": 0.6468386023294509,
+      "seconds": 27.08,
+      "samples": [
+        {
+          "quad": [
+            5423,
+            156,
+            1121,
+            75
+          ],
+          "rank": 1.0,
+          "top5": [
+            1121,
+            5423,
+            3686,
+            1464,
+            4172
+          ],
+          "decoded_query": "(Police_(Australia), Make_an_appeal_or_request, ?, 2014-03-17) -> Gold: Citizen_(Australia)",
+          "decoded_top5": [
+            "Citizen_(Australia)",
+            "Police_(Australia)",
+            "Lawyer/Attorney_(Australia)",
+            "Criminal_(Australia)",
+            "Member_of_Parliament_(Australia)"
+          ]
+        },
+        {
+          "quad": [
+            5423,
+            14,
+            1121,
+            230
+          ],
+          "rank": 1.0,
+          "top5": [
+            1121,
+            5423,
+            6994,
+            3686,
+            1464
+          ],
+          "decoded_query": "(Police_(Australia), Appeal_for_aid, ?, 2014-08-19) -> Gold: Citizen_(Australia)",
+          "decoded_top5": [
+            "Citizen_(Australia)",
+            "Police_(Australia)",
+            "Women_(Australia)",
+            "Lawyer/Attorney_(Australia)",
+            "Criminal_(Australia)"
+          ]
+        },
+        {
+          "quad": [
+            2694,
+            169,
+            4740,
+            353
+          ],
+          "rank": 5.0,
+          "top5": [
+            2442,
+            1161,
+            2694,
+            776,
+            4740
+          ],
+          "decoded_query": "(Head_of_Government_(Nigeria), Praise_or_endorse, ?, 2014-12-20) -> Gold: Muhammadu_Buhari",
+          "decoded_top5": [
+            "Government_(Nigeria)",
+            "Citizen_(Nigeria)",
+            "Head_of_Government_(Nigeria)",
+            "Boko_Haram",
+            "Muhammadu_Buhari"
+          ]
+        },
+        {
+          "quad": [
+            4407,
+            208,
+            62,
+            100
+          ],
+          "rank": 5.0,
+          "top5": [
+            5395,
+            4407,
+            5474,
+            1503,
+            62
+          ],
+          "decoded_query": "(Military_(Philippines), Threaten, ?, 2014-04-11) -> Gold: Abu_Sayyaf",
+          "decoded_top5": [
+            "Philippines",
+            "Military_(Philippines)",
+            "Police_(Philippines)",
+            "Criminal_(Philippines)",
+            "Abu_Sayyaf"
+          ]
+        },
+        {
+          "quad": [
+            3262,
+            150,
+            3922,
+            208
+          ],
+          "rank": 10.0,
+          "top5": [
+            3262,
+            1077,
+            5037,
+            6410,
+            6890
+          ],
+          "decoded_query": "(Japan, Investigate, ?, 2014-07-28) -> Gold: Malaysia",
+          "decoded_top5": [
+            "Japan",
+            "China",
+            "North_Korea",
+            "South_Korea",
+            "Vietnam"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "TNTComplEx",
+      "scenario": "Interpolation",
+      "MRR": 0.5100972459033506,
+      "Hits@1": 0.4215701104220239,
+      "Hits@3": 0.5580471940704885,
+      "Hits@10": 0.6794357888367871,
+      "seconds": 23.71,
+      "samples": [
+        {
+          "quad": [
+            5423,
+            156,
+            1121,
+            75
+          ],
+          "rank": 1.0,
+          "top5": [
+            1121,
+            1464,
+            6994,
+            4293,
+            6785
+          ],
+          "decoded_query": "(Police_(Australia), Make_an_appeal_or_request, ?, 2014-03-17) -> Gold: Citizen_(Australia)",
+          "decoded_top5": [
+            "Citizen_(Australia)",
+            "Criminal_(Australia)",
+            "Women_(Australia)",
+            "Men_(United_Kingdom)",
+            "UN_Security_Council"
+          ]
+        },
+        {
+          "quad": [
+            5423,
+            14,
+            1121,
+            230
+          ],
+          "rank": 1.0,
+          "top5": [
+            1121,
+            6994,
+            1464,
+            5423,
+            1145
+          ],
+          "decoded_query": "(Police_(Australia), Appeal_for_aid, ?, 2014-08-19) -> Gold: Citizen_(Australia)",
+          "decoded_top5": [
+            "Citizen_(Australia)",
+            "Women_(Australia)",
+            "Criminal_(Australia)",
+            "Police_(Australia)",
+            "Citizen_(India)"
+          ]
+        },
+        {
+          "quad": [
+            2694,
+            169,
+            4740,
+            353
+          ],
+          "rank": 7.0,
+          "top5": [
+            2442,
+            801,
+            6749,
+            3828,
+            1161
+          ],
+          "decoded_query": "(Head_of_Government_(Nigeria), Praise_or_endorse, ?, 2014-12-20) -> Gold: Muhammadu_Buhari",
+          "decoded_top5": [
+            "Government_(Nigeria)",
+            "Bukola_Saraki",
+            "Treasury/Finance_Ministry_(Nigeria)",
+            "Liyel_Imoke",
+            "Citizen_(Nigeria)"
+          ]
+        },
+        {
+          "quad": [
+            4407,
+            208,
+            62,
+            100
+          ],
+          "rank": 7.0,
+          "top5": [
+            5395,
+            5185,
+            3438,
+            1241,
+            6909
+          ],
+          "decoded_query": "(Military_(Philippines), Threaten, ?, 2014-04-11) -> Gold: Abu_Sayyaf",
+          "decoded_top5": [
+            "Philippines",
+            "Other_Authorities_/_Officials_(Philippines)",
+            "Justice_Department/Ministery_(Philippines)",
+            "Civil_Authority_(Philippines)",
+            "Villager_(Philippines)"
+          ]
+        },
+        {
+          "quad": [
+            3262,
+            150,
+            3922,
+            208
+          ],
+          "rank": 751.0,
+          "top5": [
+            1163,
+            5037,
+            1176,
+            1145,
+            1171
+          ],
+          "decoded_query": "(Japan, Investigate, ?, 2014-07-28) -> Gold: Malaysia",
+          "decoded_top5": [
+            "Citizen_(North_Korea)",
+            "North_Korea",
+            "Citizen_(Thailand)",
+            "Citizen_(India)",
+            "Citizen_(South_Korea)"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "GRU-HistKGR",
+      "scenario": "Interpolation",
+      "MRR": 0.4489527620165349,
+      "Hits@1": 0.33735440931780364,
+      "Hits@3": 0.5039328392073816,
+      "Hits@10": 0.6661246407502647,
+      "seconds": 16.04,
+      "samples": [
+        {
+          "quad": [
+            5423,
+            156,
+            1121,
+            75
+          ],
+          "rank": 1.0,
+          "top5": [
+            1121,
+            1464,
+            6994,
+            4097,
+            3686
+          ],
+          "decoded_query": "(Police_(Australia), Make_an_appeal_or_request, ?, 2014-03-17) -> Gold: Citizen_(Australia)",
+          "decoded_top5": [
+            "Citizen_(Australia)",
+            "Criminal_(Australia)",
+            "Women_(Australia)",
+            "Medical_Personnel_(Australia)",
+            "Lawyer/Attorney_(Australia)"
+          ]
+        },
+        {
+          "quad": [
+            5423,
+            14,
+            1121,
+            230
+          ],
+          "rank": 1.0,
+          "top5": [
+            1121,
+            6994,
+            1464,
+            6410,
+            4172
+          ],
+          "decoded_query": "(Police_(Australia), Appeal_for_aid, ?, 2014-08-19) -> Gold: Citizen_(Australia)",
+          "decoded_top5": [
+            "Citizen_(Australia)",
+            "Women_(Australia)",
+            "Criminal_(Australia)",
+            "South_Korea",
+            "Member_of_Parliament_(Australia)"
+          ]
+        },
+        {
+          "quad": [
+            2694,
+            169,
+            4740,
+            353
+          ],
+          "rank": 6.0,
+          "top5": [
+            2442,
+            1161,
+            801,
+            6749,
+            3828
+          ],
+          "decoded_query": "(Head_of_Government_(Nigeria), Praise_or_endorse, ?, 2014-12-20) -> Gold: Muhammadu_Buhari",
+          "decoded_top5": [
+            "Government_(Nigeria)",
+            "Citizen_(Nigeria)",
+            "Bukola_Saraki",
+            "Treasury/Finance_Ministry_(Nigeria)",
+            "Liyel_Imoke"
+          ]
+        },
+        {
+          "quad": [
+            4407,
+            208,
+            62,
+            100
+          ],
+          "rank": 3.0,
+          "top5": [
+            4283,
+            4468,
+            62,
+            5395,
+            1503
+          ],
+          "decoded_query": "(Military_(Philippines), Threaten, ?, 2014-04-11) -> Gold: Abu_Sayyaf",
+          "decoded_top5": [
+            "Men_(Philippines)",
+            "Military_Personnel_(Philippines)",
+            "Abu_Sayyaf",
+            "Philippines",
+            "Criminal_(Philippines)"
+          ]
+        },
+        {
+          "quad": [
+            3262,
+            150,
+            3922,
+            208
+          ],
+          "rank": 168.0,
+          "top5": [
+            5037,
+            1163,
+            1077,
+            6410,
+            5395
+          ],
+          "decoded_query": "(Japan, Investigate, ?, 2014-07-28) -> Gold: Malaysia",
+          "decoded_top5": [
+            "North_Korea",
+            "Citizen_(North_Korea)",
+            "China",
+            "South_Korea",
+            "Philippines"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "TTransE",
+      "scenario": "Extrapolation",
+      "MRR": 0.27366985523053167,
+      "Hits@1": 0.14430494630161853,
+      "Hits@3": 0.33795946150355466,
+      "Hits@10": 0.5205339585539253,
+      "seconds": 25.26,
+      "samples": [
+        {
+          "quad": [
+            13,
+            160,
+            1434,
+            314
+          ],
+          "rank": 11.0,
+          "top5": [
+            13,
+            1971,
+            4871,
+            1145,
+            1928
+          ],
+          "decoded_query": "(Aam_Aadmi_Party, Make_statement, ?, 2014-11-11) -> Gold: Court_Judge_(India)",
+          "decoded_top5": [
+            "Aam_Aadmi_Party",
+            "Employee_(India)",
+            "National_Party_(India)",
+            "Citizen_(India)",
+            "Election_Commission_(India)"
+          ]
+        },
+        {
+          "quad": [
+            145,
+            97,
+            146,
+            314
+          ],
+          "rank": 13.0,
+          "top5": [
+            145,
+            416,
+            3080,
+            4362,
+            4431
+          ],
+          "decoded_query": "(Afghan_National_Army, Employ_aerial_weapons, ?, 2014-11-11) -> Gold: Afghanistan",
+          "decoded_top5": [
+            "Afghan_National_Army",
+            "Armed_Band_(Afghanistan)",
+            "Insurgent_(Afghanistan)",
+            "Militant_(Taliban)",
+            "Military_Personnel_(Afghanistan)"
+          ]
+        },
+        {
+          "quad": [
+            145,
+            222,
+            4362,
+            314
+          ],
+          "rank": 1.0,
+          "top5": [
+            4362,
+            3080,
+            1318,
+            483,
+            443
+          ],
+          "decoded_query": "(Afghan_National_Army, Use_conventional_military_force, ?, 2014-11-11) -> Gold: Militant_(Taliban)",
+          "decoded_top5": [
+            "Militant_(Taliban)",
+            "Insurgent_(Afghanistan)",
+            "Combatant_(Taliban)",
+            "Armed_Rebel_(Afghanistan)",
+            "Armed_Gang_(Afghanistan)"
+          ]
+        },
+        {
+          "quad": [
+            146,
+            158,
+            5762,
+            314
+          ],
+          "rank": 176.0,
+          "top5": [
+            146,
+            3155,
+            4484,
+            3159,
+            6559
+          ],
+          "decoded_query": "(Afghanistan, Make_optimistic_comment, ?, 2014-11-11) -> Gold: Raheel_Sharif",
+          "decoded_top5": [
+            "Afghanistan",
+            "Iran",
+            "Military_Personnel_-_Special_(Afghanistan)",
+            "Iraq",
+            "Tajikistan"
+          ]
+        },
+        {
+          "quad": [
+            246,
+            160,
+            3155,
+            314
+          ],
+          "rank": 1.0,
+          "top5": [
+            3155,
+            246,
+            3159,
+            3158,
+            2100
+          ],
+          "decoded_query": "(Aladdin_Boroujerdi, Make_statement, ?, 2014-11-11) -> Gold: Iran",
+          "decoded_top5": [
+            "Iran",
+            "Aladdin_Boroujerdi",
+            "Iraq",
+            "Iranian_Parliament",
+            "European_Parliament"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "TNTComplEx",
+      "scenario": "Extrapolation",
+      "MRR": 0.3078084124890914,
+      "Hits@1": 0.22882317349871426,
+      "Hits@3": 0.3417032219028891,
+      "Hits@10": 0.4602556345484798,
+      "seconds": 23.84,
+      "samples": [
+        {
+          "quad": [
+            13,
+            160,
+            1434,
+            314
+          ],
+          "rank": 5.0,
+          "top5": [
+            3478,
+            1928,
+            2545,
+            7071,
+            1434
+          ],
+          "decoded_query": "(Aam_Aadmi_Party, Make_statement, ?, 2014-11-11) -> Gold: Court_Judge_(India)",
+          "decoded_top5": [
+            "Kapil_Sibal",
+            "Election_Commission_(India)",
+            "Governor_(India)",
+            "Yogendra_Yadav",
+            "Court_Judge_(India)"
+          ]
+        },
+        {
+          "quad": [
+            145,
+            97,
+            146,
+            314
+          ],
+          "rank": 18.0,
+          "top5": [
+            3080,
+            1318,
+            4362,
+            416,
+            5036
+          ],
+          "decoded_query": "(Afghan_National_Army, Employ_aerial_weapons, ?, 2014-11-11) -> Gold: Afghanistan",
+          "decoded_top5": [
+            "Insurgent_(Afghanistan)",
+            "Combatant_(Taliban)",
+            "Militant_(Taliban)",
+            "Armed_Band_(Afghanistan)",
+            "North_Atlantic_Treaty_Organization"
+          ]
+        },
+        {
+          "quad": [
+            145,
+            222,
+            4362,
+            314
+          ],
+          "rank": 1.0,
+          "top5": [
+            4362,
+            483,
+            3080,
+            1318,
+            146
+          ],
+          "decoded_query": "(Afghan_National_Army, Use_conventional_military_force, ?, 2014-11-11) -> Gold: Militant_(Taliban)",
+          "decoded_top5": [
+            "Militant_(Taliban)",
+            "Armed_Rebel_(Afghanistan)",
+            "Insurgent_(Afghanistan)",
+            "Combatant_(Taliban)",
+            "Afghanistan"
+          ]
+        },
+        {
+          "quad": [
+            146,
+            158,
+            5762,
+            314
+          ],
+          "rank": 15.0,
+          "top5": [
+            545,
+            711,
+            1923,
+            2241,
+            3341
+          ],
+          "decoded_query": "(Afghanistan, Make_optimistic_comment, ?, 2014-11-11) -> Gold: Raheel_Sharif",
+          "decoded_top5": [
+            "Ashraf_Ghani_Ahmadzai",
+            "Barack_Obama",
+            "Election_Commission_(Afghanistan)",
+            "Foreign_Affairs_(India)",
+            "John_Kerry"
+          ]
+        },
+        {
+          "quad": [
+            246,
+            160,
+            3155,
+            314
+          ],
+          "rank": 1.0,
+          "top5": [
+            3155,
+            4319,
+            5137,
+            6477,
+            956
+          ],
+          "decoded_query": "(Aladdin_Boroujerdi, Make_statement, ?, 2014-11-11) -> Gold: Iran",
+          "decoded_top5": [
+            "Iran",
+            "Middle_East",
+            "Organisation_of_Islamic_Cooperation",
+            "Student_(Iran)",
+            "Catherine_Ashton"
+          ]
+        }
+      ]
+    },
+    {
+      "model": "GRU-HistKGR",
+      "scenario": "Extrapolation",
+      "MRR": 0.33591994027750266,
+      "Hits@1": 0.2476554227802148,
+      "Hits@3": 0.37467856602631977,
+      "Hits@10": 0.5060127060959008,
+      "seconds": 15.51,
+      "samples": [
+        {
+          "quad": [
+            13,
+            160,
+            1434,
+            314
+          ],
+          "rank": 6.0,
+          "top5": [
+            2545,
+            1928,
+            4871,
+            3478,
+            7071
+          ],
+          "decoded_query": "(Aam_Aadmi_Party, Make_statement, ?, 2014-11-11) -> Gold: Court_Judge_(India)",
+          "decoded_top5": [
+            "Governor_(India)",
+            "Election_Commission_(India)",
+            "National_Party_(India)",
+            "Kapil_Sibal",
+            "Yogendra_Yadav"
+          ]
+        },
+        {
+          "quad": [
+            145,
+            97,
+            146,
+            314
+          ],
+          "rank": 1.0,
+          "top5": [
+            146,
+            4431,
+            4851,
+            1318,
+            3080
+          ],
+          "decoded_query": "(Afghan_National_Army, Employ_aerial_weapons, ?, 2014-11-11) -> Gold: Afghanistan",
+          "decoded_top5": [
+            "Afghanistan",
+            "Military_Personnel_(Afghanistan)",
+            "National_Directorate_of_Security",
+            "Combatant_(Taliban)",
+            "Insurgent_(Afghanistan)"
+          ]
+        },
+        {
+          "quad": [
+            145,
+            222,
+            4362,
+            314
+          ],
+          "rank": 1.0,
+          "top5": [
+            4362,
+            146,
+            483,
+            1318,
+            3080
+          ],
+          "decoded_query": "(Afghan_National_Army, Use_conventional_military_force, ?, 2014-11-11) -> Gold: Militant_(Taliban)",
+          "decoded_top5": [
+            "Militant_(Taliban)",
+            "Afghanistan",
+            "Armed_Rebel_(Afghanistan)",
+            "Combatant_(Taliban)",
+            "Insurgent_(Afghanistan)"
+          ]
+        },
+        {
+          "quad": [
+            146,
+            158,
+            5762,
+            314
+          ],
+          "rank": 57.0,
+          "top5": [
+            3155,
+            5036,
+            711,
+            4484,
+            545
+          ],
+          "decoded_query": "(Afghanistan, Make_optimistic_comment, ?, 2014-11-11) -> Gold: Raheel_Sharif",
+          "decoded_top5": [
+            "Iran",
+            "North_Atlantic_Treaty_Organization",
+            "Barack_Obama",
+            "Military_Personnel_-_Special_(Afghanistan)",
+            "Ashraf_Ghani_Ahmadzai"
+          ]
+        },
+        {
+          "quad": [
+            246,
+            160,
+            3155,
+            314
+          ],
+          "rank": 1.0,
+          "top5": [
+            3155,
+            2100,
+            3158,
+            956,
+            4319
+          ],
+          "decoded_query": "(Aladdin_Boroujerdi, Make_statement, ?, 2014-11-11) -> Gold: Iran",
+          "decoded_top5": [
+            "Iran",
+            "European_Parliament",
+            "Iranian_Parliament",
+            "Catherine_Ashton",
+            "Middle_East"
+          ]
+        }
+      ]
+    }
+  ]
+}
